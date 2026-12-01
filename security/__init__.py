@@ -1,0 +1,61 @@
+"""Security guardrails, policy validation, and confirmation exports."""
+
+from security.confirmation import (
+    ConfirmationError,
+    ConfirmationManager,
+    PendingAction,
+    compute_parameter_hash,
+)
+from security.guardrails import (
+    GuardrailViolation,
+    enforce_mandatory_tags,
+    validate_ami_id_format,
+    validate_ingress_rule,
+    validate_instance_count,
+    validate_instance_lifecycle_action,
+    validate_instance_type,
+    validate_key_name,
+    validate_optional_vpc_id,
+    validate_security_group_description,
+    validate_security_group_ids,
+    validate_security_group_name,
+    validate_single_instance_termination,
+    validate_user_data,
+)
+from security.policy_validator import (
+    PolicyValidator,
+    ValidatedCreateRequest,
+    ValidatedKeyPairRequest,
+    ValidatedLifecycleRequest,
+    ValidatedSecurityGroupCreateRequest,
+    ValidatedSecurityGroupRuleRequest,
+    ValidatedTerminateRequest,
+)
+
+__all__ = [
+    "ConfirmationError",
+    "ConfirmationManager",
+    "GuardrailViolation",
+    "PendingAction",
+    "PolicyValidator",
+    "ValidatedCreateRequest",
+    "ValidatedKeyPairRequest",
+    "ValidatedLifecycleRequest",
+    "ValidatedSecurityGroupCreateRequest",
+    "ValidatedSecurityGroupRuleRequest",
+    "ValidatedTerminateRequest",
+    "compute_parameter_hash",
+    "enforce_mandatory_tags",
+    "validate_ami_id_format",
+    "validate_ingress_rule",
+    "validate_instance_count",
+    "validate_instance_lifecycle_action",
+    "validate_instance_type",
+    "validate_key_name",
+    "validate_optional_vpc_id",
+    "validate_security_group_description",
+    "validate_security_group_ids",
+    "validate_security_group_name",
+    "validate_single_instance_termination",
+    "validate_user_data",
+]
